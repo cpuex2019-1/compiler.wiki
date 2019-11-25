@@ -1,4 +1,4 @@
-Welcome to the compiler wiki!
+# Welcome to the compiler wiki!
 
 ### memo
 yaccのメインの関数名は%start hogeのhoge  
